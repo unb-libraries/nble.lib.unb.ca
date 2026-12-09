@@ -52,7 +52,8 @@ settings:
         styles: false
       multiBlock: true
     ckeditor5_sourceEditing:
-      allowed_tags: {  }
+      allowed_tags:
+        - '<h2 id class>'
     linkit_extension:
       linkit_enabled: true
       linkit_profile: all_content_types
