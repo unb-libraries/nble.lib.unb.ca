@@ -74,6 +74,9 @@
       },
       "drupal/scrollup": {
         "PHP 8.3 null config fixes": "/build/patches/scrollup_3.x_php_8.3.patch"
+      },
+      "drupal/login_destination": {
+        "Drupal 11.5 toolbar.user_link_builder rename (https://www.drupal.org/project/login_destination/issues/3645784)": "https://www.drupal.org/files/issues/2026-12-13/login_destination-3645784-11-mr28.patch"
       }
     }
   },
