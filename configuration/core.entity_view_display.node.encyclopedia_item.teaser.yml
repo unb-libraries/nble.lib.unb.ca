@@ -9,7 +9,7 @@ dependencies:
     - field.field.node.encyclopedia_item.field_image
     - node.type.encyclopedia_item
   module:
-    - text
+    - text_with_summary
     - user
 id: node.encyclopedia_item.teaser
 targetEntityType: node
